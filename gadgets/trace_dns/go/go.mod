@@ -1,11 +1,10 @@
 module trace_dns
 
-go 1.22.8
+go 1.25.0
 
 require (
-	// Version doesn't matter because of the replace directive below.
-	github.com/inspektor-gadget/inspektor-gadget v0.0.0
-	golang.org/x/net v0.29.0
+	github.com/inspektor-gadget/inspektor-gadget v0.59.1
+	golang.org/x/net v0.58.0
 )
 
 // Only needed by in-tree gadgets
